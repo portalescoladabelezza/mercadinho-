@@ -1,0 +1,6 @@
+{
+  "name": "Super Baratinho",
+  "description": "Ofertas de mercado, hortifruti, limpeza, bebidas e utilidades para economizar no dia a dia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
