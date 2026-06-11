@@ -27,7 +27,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full bg-primary text-white shadow-lg border-b-4 border-secondary font-sans" id="header">
       {/* Top Banner Accent */}
-      <div className="bg-dark/80 text-secondary py-1.5 px-4 text-center text-xs font-semibold tracking-wide flex items-center justify-center gap-1.5 border-b border-primary/20">
+      <div className="hidden sm:flex bg-dark/80 text-secondary py-1.5 px-4 text-center text-xs font-semibold tracking-wide items-center justify-center gap-1.5 border-b border-primary/20">
         <Tag className="w-3.5 h-3.5 animate-pulse" />
         <span>O MERCADINHO MAIS BARATO DA REGIÃO! ECONOMIA DE VERDADE TODO DIA.</span>
       </div>
